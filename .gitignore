@@ -1,0 +1,130 @@
+# ==========================================
+# Segredos, variáveis de ambiente e credenciais
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+secrets/
+credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# ==========================================
+# Java / Maven / Gradle (Backend)
+# ==========================================
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.nar
+*.iml
+*.ipr
+*.iws
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (compartilhado Java / Android)
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ==========================================
+# Mobile - Android (se o app for nativo/Kotlin/Java)
+# ==========================================
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.orig
+*.metadata.json
+
+# ==========================================
+# Mobile - Flutter / Dart (se usar Flutter)
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutterpodspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+android/app/debug
+android/app/profile
+android/app/release
+
+# ==========================================
+# MySQL (dumps, backups e dados locais)
+# ==========================================
+*.sql.gz
+*.dump
+*.bak
+mysql-data/
+mysqldata/
+db_data/
+data/mysql/
+*.ibd
+*.frm
+*.MYI
+*.MYD
+# Se quiser versionar scripts de schema/seed, mantenha a linha abaixo:
+!database/schema.sql
+!database/seed.sql
+
+# ==========================================
+# IDEs e Editores
+# ==========================================
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.project
+.classpath
+.settings/
+
+# ==========================================
+# Sistemas Operacionais
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JDK / SDK local dentro da pasta do projeto
+oracleJdk-27/
+*jdk*/
+*JDK*/
